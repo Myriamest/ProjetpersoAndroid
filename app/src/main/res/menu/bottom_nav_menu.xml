@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_instruments"
+        android:title="Instruments"
+        android:icon="@android:drawable/ic_menu_search"/>
+
+    <item
+        android:id="@+id/nav_panier"
+        android:title="Panier"
+        android:icon="@android:drawable/ic_menu_add"/>
+
+    <item
+        android:id="@+id/nav_emprunts"
+        android:title="Mes emprunts"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="Déconnexion"
+        android:icon="@android:drawable/ic_lock_power_off"/>
+
+</menu>
